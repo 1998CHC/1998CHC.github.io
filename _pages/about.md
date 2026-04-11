@@ -24,6 +24,7 @@ redirect_from:
 
 <span class='anchor' id='-news'></span>
 # 🔥 News
+- *2026.04*: &nbsp;🎉🎉 OMG-Bench was selected as <span style="color:Red ;"> Highlight by CVPR 2026 !!!</span>
 - *2026.02*: &nbsp;🎉🎉 OMG-Bench was accepted by <span style="color:Red ;">CVPR 2026</span>.
 - *2026.02*: &nbsp;🎉🎉 UST-Hand was accepted by <span style="color:Red ;">CVPR 2026</span>.
 - *2025.09*: &nbsp;🎉🎉 My homepage is ready!
@@ -33,7 +34,7 @@ redirect_from:
 <span class='anchor' id='-publications'></span>
 # 📝 Publications 
 
-- &nbsp; <span class="badge" style="font-size:16px;">CVPR 2026 (CCF-A)</span> &nbsp;**OMG-Bench: A New Challenging Benchmark for Skeleton-based Online Micro Hand Gesture Recognition**
+- &nbsp; <span class="badge" style="font-size:16px;">CVPR 2026 (<span style="color:Red ;">Highlight</span>, CCF-A)</span> &nbsp;**OMG-Bench: A New Challenging Benchmark for Skeleton-based Online Micro Hand Gesture Recognition**
 
   <span style="font-size:14px;"><strong style="color:#DE3163;">Haochen Chang</strong>, Pengfei Ren, Buyuan Zhang, Da Li, Tianhao Han, Haoyang Zhang, Liang Xie, Hongbo Chen, Erwei Yin </span>
 
