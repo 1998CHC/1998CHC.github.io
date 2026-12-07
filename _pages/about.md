@@ -24,6 +24,7 @@ redirect_from:
 
 <span class='anchor' id='-news'></span>
 # 🔥 News
+- *2026.12*: &nbsp;🎉🎉 Three papers were accepted by <span style="color:Red ;">AAAI 2027</span>!
 - *2026.04*: &nbsp;🎉🎉 OMG-Bench was selected as <span style="color:Red ;"> Highlight by CVPR 2026 !!!</span>
 - *2026.02*: &nbsp;🎉🎉 OMG-Bench was accepted by <span style="color:Red ;">CVPR 2026</span>.
 - *2026.02*: &nbsp;🎉🎉 UST-Hand was accepted by <span style="color:Red ;">CVPR 2026</span>.
@@ -34,6 +35,27 @@ redirect_from:
 
 <span class='anchor' id='-publications'></span>
 # 📝 Publications 
+
+- &nbsp; <span class="badge" style="font-size:16px;">AAAI 2027 (CCF-A)</span> &nbsp;**Make Contact Great Again: Toward Unified Interaction Prior for Dexterous Grasp Generation**
+
+  <span style="font-size:14px;"><strong style="color:#DE3163;">Haochen Chang</strong>, Pengfei Ren, Haoyang Zhang, Tianhao Han, Yiwen Zhan, Liang Xie, Hongbo Chen, Erwei Yin </span>
+
+  <span style="font-size:14px;">*AAAI Conference on Artificial Intelligence **(AAAI, CCF-A)**, 2027* </span>
+
+
+- &nbsp; <span class="badge" style="font-size:16px;">AAAI 2027 (CCF-A)</span> &nbsp;**MVHOR: Multi-View Hand-Object Reconstruction with Progressive Sparse Proxy Interaction**
+
+  <span style="font-size:14px;">Tianhao Han, Pengfei Ren, Haoyang Zhang, Qianya Wang, <strong style="color:#DE3163;">Haochen Chang</strong>, Liang Xie, Erwei Yin </span>
+
+  <span style="font-size:14px;">*AAAI Conference on Artificial Intelligence **(AAAI, CCF-A)**, 2027* </span>
+
+
+- &nbsp; <span class="badge" style="font-size:16px;">AAAI 2027 (CCF-A)</span> &nbsp;**Judge as Humans Do: A Multi-Dimensional Human-Perception Benchmark for Dexterous Grasping**
+
+  <span style="font-size:14px;">Yiwen Zhan, Pengfei Ren, <strong style="color:#DE3163;">Haochen Chang</strong>, Mingyang Ding, Jingyu Ye, Shunkun Yang </span>
+
+  <span style="font-size:14px;">*AAAI Conference on Artificial Intelligence **(AAAI, CCF-A)**, 2027* </span>
+
 
 - &nbsp; <span class="badge" style="font-size:16px;">CVPR 2026 (CCF-A) Highlight</span> &nbsp;**OMG-Bench: A New Challenging Benchmark for Skeleton-based Online Micro Hand Gesture Recognition**
 
