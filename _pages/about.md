@@ -38,12 +38,20 @@ redirect_from:
 
 - &nbsp; <span class="badge" style="font-size:16px;">AAAI 2027 (CCF-A)</span> &nbsp;**Make Contact Great Again: Toward Unified Interaction Prior for Dexterous Grasp Generation**
 
+  <a class="publication-figure" href="{{ '/images/publications/make-contact-great-again.png' | relative_url }}">
+    <img src="{{ '/images/publications/make-contact-great-again.png' | relative_url }}" alt="Make Contact Great Again: Toward Unified Interaction Prior for Dexterous Grasp Generation — overview" width="1786" height="895" loading="lazy" decoding="async">
+  </a>
+
   <span style="font-size:14px;"><strong style="color:#DE3163;">Haochen Chang</strong>, Pengfei Ren, Haoyang Zhang, Tianhao Han, Yiwen Zhan, Liang Xie, Hongbo Chen, Erwei Yin </span>
 
   <span style="font-size:14px;">*AAAI Conference on Artificial Intelligence **(AAAI, CCF-A)**, 2027* </span>
 
 
 - &nbsp; <span class="badge" style="font-size:16px;">AAAI 2027 (CCF-A)</span> &nbsp;**MVHOR: Multi-View Hand-Object Reconstruction with Progressive Sparse Proxy Interaction**
+
+  <a class="publication-figure" href="{{ '/images/publications/mvhor.png' | relative_url }}">
+    <img src="{{ '/images/publications/mvhor.png' | relative_url }}" alt="MVHOR: Multi-View Hand-Object Reconstruction with Progressive Sparse Proxy Interaction — overview" width="1564" height="853" loading="lazy" decoding="async">
+  </a>
 
   <span style="font-size:14px;">Tianhao Han, Pengfei Ren, Haoyang Zhang, Qianya Wang, <strong style="color:#DE3163;">Haochen Chang</strong>, Liang Xie, Erwei Yin </span>
 
@@ -52,12 +60,20 @@ redirect_from:
 
 - &nbsp; <span class="badge" style="font-size:16px;">AAAI 2027 (CCF-A)</span> &nbsp;**Judge as Humans Do: A Multi-Dimensional Human-Perception Benchmark for Dexterous Grasping**
 
+  <a class="publication-figure" href="{{ '/images/publications/judge-as-humans-do.png' | relative_url }}">
+    <img src="{{ '/images/publications/judge-as-humans-do.png' | relative_url }}" alt="Judge as Humans Do: A Multi-Dimensional Human-Perception Benchmark for Dexterous Grasping — overview" width="1030" height="480" loading="lazy" decoding="async">
+  </a>
+
   <span style="font-size:14px;">Yiwen Zhan, Pengfei Ren, <strong style="color:#DE3163;">Haochen Chang</strong>, Mingyang Ding, Jingyu Ye, Shunkun Yang </span>
 
   <span style="font-size:14px;">*AAAI Conference on Artificial Intelligence **(AAAI, CCF-A)**, 2027* </span>
 
 
 - &nbsp; <span class="badge" style="font-size:16px;">CVPR 2026 (CCF-A) Highlight</span> &nbsp;**OMG-Bench: A New Challenging Benchmark for Skeleton-based Online Micro Hand Gesture Recognition**
+
+  <a class="publication-figure" href="{{ '/images/publications/omg-bench.png' | relative_url }}">
+    <img src="{{ '/images/publications/omg-bench.png' | relative_url }}" alt="OMG-Bench: A New Challenging Benchmark for Skeleton-based Online Micro Hand Gesture Recognition — overview" width="1974" height="855" loading="lazy" decoding="async">
+  </a>
 
   <span style="font-size:14px;"><strong style="color:#DE3163;">Haochen Chang</strong>, Pengfei Ren, Buyuan Zhang, Da Li, Tianhao Han, Haoyang Zhang, Liang Xie, Hongbo Chen, Erwei Yin </span>
 
@@ -66,12 +82,20 @@ redirect_from:
 
 - &nbsp; <span class="badge" style="font-size:16px;">CVPR 2026 (CCF-A)</span> &nbsp;**UST-Hand: An Uncertainty-aware Spatiotemporal Point Cloud Interaction Network for 3D Self-supervised Hand Pose Estimation**
 
+  <a class="publication-figure" href="{{ '/images/publications/ust-hand.png' | relative_url }}">
+    <img src="{{ '/images/publications/ust-hand.png' | relative_url }}" alt="UST-Hand: An Uncertainty-aware Spatiotemporal Point Cloud Interaction Network for 3D Self-supervised Hand Pose Estimation — overview" width="1831" height="624" loading="lazy" decoding="async">
+  </a>
+
   <span style="font-size:14px;">Tianhao Han, Haoyang Zhang, Liang Xie, <strong style="color:#DE3163;">Haochen Chang</strong>, Kun Gao, Yuan Cheng, Pengfei Ren, Erwei Yin </span>
 
   <span style="font-size:14px;">*IEEE/CVF Conference on Computer Vision and Pattern Recognition **(CVPR, CCF-A)**, 2026* </span>[[Paper](https://1998chc.github.io/)]
 
 
 - &nbsp; <span class="badge" style="font-size:16px;">ICCV 2025 (CCF-A)</span> &nbsp;**Hierarchical-aware Orthogonal Disentanglement Framework for Fine-grained Skeleton-based Action Recognition**
+
+  <a class="publication-figure" href="{{ '/images/publications/hiod.png' | relative_url }}">
+    <img src="{{ '/images/publications/hiod.png' | relative_url }}" alt="Hierarchical-aware Orthogonal Disentanglement Framework for Fine-grained Skeleton-based Action Recognition — overview" width="1191" height="571" loading="lazy" decoding="async">
+  </a>
 
   <span style="font-size:14px;"><strong style="color:#DE3163;">Haochen Chang</strong>, Pengfei Ren, Haoyang Zhang, Liang Xie, Hongbo Chen, Erwei Yin </span>
 
@@ -80,6 +104,10 @@ redirect_from:
 
 - &nbsp; <span class="badge" style="font-size:16px;">IJCAI 2025 (CCF-A)</span> &nbsp;**Hallucination Reduction in Video-Language Models via Hierarchical Multimodal Consistency**
 
+  <a class="publication-figure" href="{{ '/images/publications/hallucination-reduction.png' | relative_url }}">
+    <img src="{{ '/images/publications/hallucination-reduction.png' | relative_url }}" alt="Hallucination Reduction in Video-Language Models via Hierarchical Multimodal Consistency — overview" width="1410" height="894" loading="lazy" decoding="async">
+  </a>
+
   <span style="font-size:14px;">Jisheng Dang, Shengjun Deng, <strong style="color:#DE3163;">Haochen Chang</strong>, Teng Wang, Bimei Wang, Shude Wang, Nannan Zhu, Guo Niu, Jingwen Zhao, Jizhao Liu </span>
 
   <span style="font-size:14px;">*International Joint Conference on Artificial Intelligence **(IJCAI, CCF-A)**, 2025* </span>[[Paper](https://www.ijcai.org/proceedings/2025/1019.pdf)]
@@ -87,12 +115,20 @@ redirect_from:
 
 - &nbsp; <span class="badge" style="font-size:16px;">TIM 2025 (JCR-Q1)</span> &nbsp;**Robust 6DoF Pose Tracking Considering Contour and Interior Correspondence Uncertainty for AR Assembly Guidance**
 
+  <a class="publication-figure" href="{{ '/images/publications/robust-6dof-pose-tracking.png' | relative_url }}">
+    <img src="{{ '/images/publications/robust-6dof-pose-tracking.png' | relative_url }}" alt="Robust 6DoF Pose Tracking Considering Contour and Interior Correspondence Uncertainty for AR Assembly Guidance — overview" width="1710" height="590" loading="lazy" decoding="async">
+  </a>
+
   <span style="font-size:14px;">Jixiang Chen, Jing Chen, Kai Liu, <strong style="color:#DE3163;">Haochen Chang</strong>, Shanfeng Fu, Jian Yang </span>
 
   <span style="font-size:14px;">*IEEE Transactions on Instrumentation and Measurement **(TIM, JCR-Q1)**, 2025* </span>[[Paper](https://arxiv.org/pdf/2502.11971)]
 
 
 - &nbsp; <span class="badge" style="font-size:16px;">ICASSP 2024 (CCF-B)</span> &nbsp;**Wavelet-decoupling contrastive enhancement network for fine-grained skeleton-based action recognition**
+
+  <a class="publication-figure" href="{{ '/images/publications/wavelet-decoupling.png' | relative_url }}">
+    <img src="{{ '/images/publications/wavelet-decoupling.png' | relative_url }}" alt="Wavelet-decoupling contrastive enhancement network for fine-grained skeleton-based action recognition — overview" width="1624" height="651" loading="lazy" decoding="async">
+  </a>
 
   <span style="font-size:14px;"><strong style="color:#DE3163;">Haochen Chang</strong>, Jing Chen, Yilin Li, Jixiang Chen, Xiaofeng Zhang </span>
 

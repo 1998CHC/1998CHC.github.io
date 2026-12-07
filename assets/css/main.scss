@@ -108,6 +108,21 @@ h1:before, .anchor:before {
     font-size: .8em;
 }
 
+.page__content .publication-figure {
+    display: block;
+    width: 100%;
+    max-width: 900px;
+    margin: 1em auto;
+    border-bottom: 0;
+
+    img {
+        display: block;
+        width: 100%;
+        height: auto;
+        margin: 0;
+    }
+}
+
 .award {
     padding-left: .5rem;
     padding-right: .5rem;
